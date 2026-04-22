@@ -1,4 +1,25 @@
-# React + TypeScript + Vite
+# Sakin landing
+
+React + TypeScript + Vite — bilingual (EN/AR) marketing page for **Sakin®**.
+
+## GitHub Pages
+
+Live URL (after the first successful deploy): **https://ziad-alhusseiny.github.io/sakin-landing/**
+
+1. In the repo on GitHub: **Settings → Pages → Build and deployment**, set **Source** to **GitHub Actions** (once).
+2. Pushes to `main` run [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml), which builds with `VITE_BASE=/sakin-landing/` so assets load under the project path.
+
+Local check matching production paths:
+
+```bash
+VITE_BASE=/sakin-landing/ npm run build && VITE_BASE=/sakin-landing/ npm run preview
+```
+
+Then open the URL shown in the terminal (include the `/sakin-landing/` path).
+
+---
+
+## React + TypeScript + Vite (template notes)
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
